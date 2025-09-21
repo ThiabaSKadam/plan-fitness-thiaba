@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Callisthénie - Thiaba</title>
+    <style>
+        body { 
+            background: linear-gradient(135deg, #1e293b, #000000);
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        .header {
+            background: linear-gradient(90deg, #ea580c, #dc2626);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .card {
+            background: #1e293b;
+            border: 1px solid #475569;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #334155;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #475569;
+        }
+        th {
+            background: #1e293b;
+            color: #cbd5e1;
+            font-weight: bold;
+        }
+        .tab-button {
+            background: #334155;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin: 5px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .tab-button.active {
+            background: #ea580c;
+        }
+        .tab-button:hover {
+            background: #475569;
+        }
+        .tab-button.active:hover {
+            background: #ea580c;
+        }
+        .content {
+            display: none;
+        }
+        .content.active {
+            display: block;
+        }
+        .phase-box {
+            background: #334155;
+            border-left: 4px solid #ea580c;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .green { color: #4ade80; }
+        .orange { color: #fb923c; }
+        .blue { color: #06b6d4; }
+        .yellow { color: #fbbf24; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎯 Plan Callisthénie - Thiaba (12 Semaines)</h1>
+        <p>🕐 3x/semaine, 1h | 👤 Débutant/Intermédiaire | 🎯 Perte de 
+poids | 🏠 À domicile</p>
+    </div>
+
+    <!-- Navigation -->
+    <div>
+        <button class="tab-button active" 
+onclick="showContent('plan')">Plan</button>
+        <button class="tab-button" 
+onclick="showContent('progression')">Progression</button>
+        <button class="tab-button" 
+onclick="showContent('nutrition')">Nutrition</button>
+    </div>
+
+    <!-- PLAN D'ENTRAÎNEMENT -->
+    <div id="plan" class="content active">
+        <div class="card">
+            <h2 class="orange">JOUR 1 - HAUT DU CORPS + CARDIO</h2>
+            
+            <h3>Échauffement (8-10 min)</h3>
+            <table>
+                
+<tr><th>Exercice</th><th>Séries</th><th>Répétitions</th><th>Repos</th></tr>
+                <tr><td>Rotations des bras</td><td>2</td><td>10 chaque 
+sens</td><td>30s</td></tr>
+                <tr><td>Rotations épaules</td><td>2</td><td>10 
+avant/arrière</td><td>30s</td></tr>
+                <tr><td>Élévations 
+genoux</td><td>2</td><td>20</td><td>30s</td></tr>
+                <tr><td>Jumping jacks 
+modifiés</td><td>2</td><td>15</td><td>30s</td></tr>
+            </table>
+
+            <h3>Exercices Principaux (30-35 min)</h3>
+            <table>
+                
+<tr><th>Exercice</th><th>Séries</th><th>Répétitions</th><th>Repos</th><th>Progression</th></tr>
+                <tr><td>Pompes modifiées 
+(genoux)</td><td>3</td><td>8-12</td><td>60-90s</td><td 
+class="green">Pompes sur pieds</td></tr>
+                
+<tr><td>Planche</td><td>3</td><td>20-30s</td><td>60s</td><td 
+class="green">+5s/semaine</td></tr>
+                <tr><td>Dips sur 
+chaise</td><td>3</td><td>6-10</td><td>60-90s</td><td 
+class="green">Amplitude complète</td></tr>
+                <tr><td>Pike 
+Push-ups</td><td>2</td><td>5-8</td><td>90s</td><td class="green">Plus 
+profond</td></tr>
+                <tr><td>Mountain 
+Climbers</td><td>3</td><td>30s</td><td>45s</td><td class="green">Plus 
+rapide</td></tr>
+            </table>
+
+            <h3>Cardio Final (10 min)</h3>
+            <table>
+                
+<tr><th>Exercice</th><th>Séries</th><th>Durée</th><th>Repos</th></tr>
+                <tr><td>Marche rapide/Burpees modifiés</td><td>3</td><td>1 
+min</td><td>30s</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2 class="orange">JOUR 2 - BAS DU CORPS + CORE</h2>
+            
+            <h3>Échauffement (8-10 min)</h3>
+            <table>
+                
+<tr><th>Exercice</th><th>Séries</th><th>Répétitions</th><th>Repos</th></tr>
+                <tr><td>Rotations hanches</td><td>2</td><td>10 chaque 
+sens</td><td>30s</td></tr>
+                <tr><td>Levées de 
+genoux</td><td>2</td><td>15</td><td>30s</td></tr>
+                <tr><td>Fentes dynamiques</td><td>2</td><td>8 chaque 
+côté</td><td>30s</td></tr>
+                <tr><td>Rotations 
+chevilles</td><td>2</td><td>10</td><td>30s</td></tr>
+            </table>
+
+            <h3>Exercices Principaux (30-35 min)</h3>
+            <table>
+                
+<tr><th>Exercice</th><th>Séries</th><th>Répétitions</th><th>Repos</th><th>Progression</th></tr>
+                <tr><td>Squats</td><td>3</td><td>12-20</td><td>60s</td><td 
+class="green">Amplitude complète</td></tr>
+                <tr><td>Fentes alternées</td><td>3</td><td>10 
+chaque</td><td>60-90s</td><td class="green">Plus profondes</td></tr>
+                <tr><td>Squats bulgares</td><td>2</td><td>8 
+chaque</td><td>90s</td><td class="green">Pied plus haut</td></tr>
+                <tr><td>Glute 
+bridges</td><td>3</td><td>15-20</td><td>45s</td><td class="green">Une 
+jambe</td></tr>
+                <tr><td>Wall 
+Sit</td><td>3</td><td>30-45s</td><td>60s</td><td 
+class="green">+10s/semaine</td></tr>
+                <tr><td>Calf 
+Raises</td><td>3</td><td>20-25</td><td>45s</td><td class="green">Une 
+jambe</td></tr>
+            </table>
+
+            <h3>Core Finisher (10 min)</h3>
+            <table>
+                
+<tr><th>Exercice</th><th>Séries</th><th>Répétitions</th><th>Repos</th></tr>
+                
+<tr><td>Crunches</td><td>2</td><td>15</td><td>45s</td></tr>
+                <tr><td>Planche latérale</td><td>2</td><td>15-20s 
+chaque</td><td>60s</td></tr>
+                <tr><td>Dead bug</td><td>2</td><td>10 
+chaque</td><td>45s</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2 class="orange">JOUR 3 - FULL BODY HIIT</h2>
+            
+            <h3>Circuit 1 (45s travail / 15s repos - 3 tours)</h3>
+            <table>
+                
+<tr><th>Exercice</th><th>Durée</th><th>Repos</th><th>Note</th></tr>
+                <tr><td>Squats sautés 
+modifiés</td><td>45s</td><td>15s</td><td class="yellow">2 min entre 
+circuits</td></tr>
+                <tr><td>Pompes 
+modifiées</td><td>45s</td><td>15s</td><td>-</td></tr>
+                <tr><td>Mountain climbers 
+lents</td><td>45s</td><td>15s</td><td>-</td></tr>
+                
+<tr><td>Planche</td><td>45s</td><td>15s</td><td>-</td></tr>
+                <tr><td>Burpees 
+modifiés</td><td>45s</td><td>15s</td><td>-</td></tr>
+            </table>
+
+            <h3>Circuit 2 (40s travail / 20s repos - 2 tours)</h3>
+            <table>
+                
+<tr><th>Exercice</th><th>Durée</th><th>Repos</th><th>Note</th></tr>
+                <tr><td>Fentes alternées</td><td>40s</td><td>20s</td><td 
+class="yellow">2 min entre circuits</td></tr>
+                <tr><td>Pike 
+push-ups</td><td>40s</td><td>20s</td><td>-</td></tr>
+                <tr><td>Russian 
+twists</td><td>40s</td><td>20s</td><td>-</td></tr>
+                <tr><td>Wall 
+sit</td><td>40s</td><td>20s</td><td>-</td></tr>
+                <tr><td>Jumping jacks 
+modifiés</td><td>40s</td><td>20s</td><td>-</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- PROGRESSION -->
+    <div id="progression" class="content">
+        <div class="card">
+            <h2 class="orange">📈 Progression par Phases</h2>
+            
+            <div class="phase-box">
+                <h3>Semaines 1-2 : Adaptation</h3>
+                <p>Technique parfaite, versions modifiées, écoute du 
+corps</p>
+            </div>
+
+            <div class="phase-box">
+                <h3>Semaines 3-4 : Développement</h3>
+                <p>+répétitions, -repos, introduction exercices 
+standard</p>
+            </div>
+
+            <div class="phase-box">
+                <h3>Semaines 5-8 : Renforcement</h3>
+                <p>Intensité augmentée, variantes difficiles, +temps 
+planche</p>
+            </div>
+
+            <div class="phase-box">
+                <h3>Semaines 9-12 : Optimisation</h3>
+                <p>Maîtrise complète, préparation niveau intermédiaire</p>
+            </div>
+
+            <h3 class="green">📊 Suivi Hebdomadaire</h3>
+            <table>
+                
+<tr><th>Mesure</th><th>Fréquence</th><th>Objectif</th></tr>
+                <tr><td>Poids corporel</td><td>Hebdomadaire</td><td 
+class="green">-0.5 à -1 kg/semaine</td></tr>
+                <tr><td>Circonférences</td><td>Hebdomadaire</td><td 
+class="green">Taille, hanches, bras, cuisses</td></tr>
+                <tr><td>Photos progression</td><td>Hebdomadaire</td><td 
+class="green">Face, profil, dos</td></tr>
+                <tr><td>Performances</td><td>Chaque séance</td><td 
+class="green">Temps planche, nb pompes</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- NUTRITION -->
+    <div id="nutrition" class="content">
+        <div class="card">
+            <h2 class="orange">💧 Plan Nutritionnel</h2>
+            
+            <h3>Recommandations Quotidiennes</h3>
+            <table>
+                <tr><th>Élément</th><th>Valeur</th><th>Détails</th></tr>
+                <tr><td>Calories quotidiennes</td><td 
+class="orange"><strong>1890 kcal</strong></td><td>40% glucides, 30% 
+protéines, 30% lipides</td></tr>
+                <tr><td>Eau quotidienne</td><td class="blue"><strong>3.7 
+L</strong></td><td>500ml pré-training, 250ml/15-20min pendant</td></tr>
+                <tr><td>Pré-entraînement</td><td 
+class="yellow"><strong>1-2h avant</strong></td><td>Collation légère avec 
+glucides</td></tr>
+                <tr><td>Post-entraînement</td><td class="green"><strong>30 
+min après</strong></td><td>Protéines + glucides pour 
+récupération</td></tr>
+            </table>
+
+            <br>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <div class="phase-box" style="flex: 1; min-width: 200px;">
+                    <h4>🎯 Objectifs Mois 1</h4>
+                    <p>Adaptation et formation d'habitudes</p>
+                </div>
+                <div class="phase-box" style="flex: 1; min-width: 200px;">
+                    <h4>💪 Objectifs Mois 2</h4>
+                    <p>Amélioration force et endurance</p>
+                </div>
+                <div class="phase-box" style="flex: 1; min-width: 200px;">
+                    <h4>🏆 Objectifs Mois 3</h4>
+                    <p>Résultats visibles et niveau supérieur</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showContent(contentId) {
+            // Masquer tous les contenus
+            const contents = document.querySelectorAll('.content');
+            contents.forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Masquer tous les boutons actifs
+            const buttons = document.querySelectorAll('.tab-button');
+            buttons.forEach(button => {
+                button.classList.remove('active');
+            });
+            
+            // Afficher le contenu sélectionné
+            document.getElementById(contentId).classList.add('active');
+            
+            // Activer le bouton cliqué
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
